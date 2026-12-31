@@ -1,0 +1,14 @@
+test_workflow (test_http.HttpTests.test_workflow) ... ok
+test_boundary (test_service.CandidateTests.test_boundary) ... ok
+test_delete_cascade (test_service.CandidateTests.test_delete_cascade) ... ok
+test_invalid (test_service.CandidateTests.test_invalid) ... ok
+test_matches (test_service.CandidateTests.test_matches) ... ok
+test_null (test_service.CandidateTests.test_null) ... ok
+test_seed (test_service.CandidateTests.test_seed) ... ok
+test_transaction_rollback (test_service.CandidateTests.test_transaction_rollback) ... ok
+test_update_skills (test_service.CandidateTests.test_update_skills) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.296s
+
+OK

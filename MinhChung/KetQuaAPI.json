@@ -1,0 +1,146 @@
+{
+  "/api/data": {
+    "candidates": [
+      {
+        "CVNo": 0,
+        "FullName": "Nguyễn Văn A",
+        "EmailAddress": "a@gmail.com",
+        "WorkExperienceYear": 2,
+        "ExpectedSalary": 5000
+      },
+      {
+        "CVNo": 1,
+        "FullName": "Nguyễn Văn B",
+        "EmailAddress": "b@gmail.com",
+        "WorkExperienceYear": 3,
+        "ExpectedSalary": 6000
+      },
+      {
+        "CVNo": 2,
+        "FullName": "Nguyễn Văn C",
+        "EmailAddress": "c@gmail.com",
+        "WorkExperienceYear": 5,
+        "ExpectedSalary": 6000
+      },
+      {
+        "CVNo": 3,
+        "FullName": "Nguyễn Văn D",
+        "EmailAddress": "d@gmail.com",
+        "WorkExperienceYear": 4,
+        "ExpectedSalary": 3000
+      },
+      {
+        "CVNo": 4,
+        "FullName": "Nguyễn Văn E",
+        "EmailAddress": "e@gmail.com",
+        "WorkExperienceYear": null,
+        "ExpectedSalary": null
+      }
+    ],
+    "skills": [
+      {
+        "SkillNo": 14,
+        "SkillName": "AI"
+      },
+      {
+        "SkillNo": 17,
+        "SkillName": "Android app development (Kotlin)"
+      },
+      {
+        "SkillNo": 9,
+        "SkillName": "C#"
+      },
+      {
+        "SkillNo": 15,
+        "SkillName": "Data Analysis"
+      },
+      {
+        "SkillNo": 13,
+        "SkillName": "HTML, CSS, Javascript"
+      },
+      {
+        "SkillNo": 10,
+        "SkillName": "Java"
+      },
+      {
+        "SkillNo": 12,
+        "SkillName": "Python"
+      },
+      {
+        "SkillNo": 11,
+        "SkillName": "Spring Boot (Java)"
+      },
+      {
+        "SkillNo": 16,
+        "SkillName": "iOS app development (Swift)"
+      }
+    ],
+    "jobs": [
+      {
+        "JobId": 1,
+        "JobTitle": "Senior Full Stack Developer C#",
+        "JobDescription": "Lập trình C#",
+        "RequiredSkillId": 9,
+        "RequiredExperience": 1,
+        "RequiredMaxSalary": 7000,
+        "SkillName": "C#"
+      },
+      {
+        "JobId": 2,
+        "JobTitle": "Chuyên viên lập trình Web",
+        "JobDescription": "Phát triển giao diện web",
+        "RequiredSkillId": 13,
+        "RequiredExperience": 2,
+        "RequiredMaxSalary": 7000,
+        "SkillName": "HTML, CSS, Javascript"
+      },
+      {
+        "JobId": 3,
+        "JobTitle": "Python Developer",
+        "JobDescription": "Phát triển ứng dụng Python",
+        "RequiredSkillId": 12,
+        "RequiredExperience": 3,
+        "RequiredMaxSalary": 6500,
+        "SkillName": "Python"
+      }
+    ]
+  },
+  "/api/skills?cv=1": [
+    9,
+    10
+  ],
+  "/api/matches?job=1": [
+    {
+      "CVNo": 0,
+      "FullName": "Nguyễn Văn A",
+      "EmailAddress": "a@gmail.com",
+      "WorkExperienceYear": 2,
+      "ExpectedSalary": 5000
+    },
+    {
+      "CVNo": 1,
+      "FullName": "Nguyễn Văn B",
+      "EmailAddress": "b@gmail.com",
+      "WorkExperienceYear": 3,
+      "ExpectedSalary": 6000
+    }
+  ],
+  "/api/matches?job=2": [
+    {
+      "CVNo": 2,
+      "FullName": "Nguyễn Văn C",
+      "EmailAddress": "c@gmail.com",
+      "WorkExperienceYear": 5,
+      "ExpectedSalary": 6000
+    }
+  ],
+  "/api/matches?job=3": [
+    {
+      "CVNo": 2,
+      "FullName": "Nguyễn Văn C",
+      "EmailAddress": "c@gmail.com",
+      "WorkExperienceYear": 5,
+      "ExpectedSalary": 6000
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+MINH CHỨNG SỬ DỤNG AI – NHÓM 10
+Công cụ: ChatGPT (cuộc trò chuyện hiện tại, 31/12/2026).
+Yêu cầu thực tế của người dùng: "làm bài theo yêu cầu" cùng ảnh nội dung bài tập, file ASM7.pdf và scriptSQL.sql.txt.
+Phạm vi ChatGPT hỗ trợ: đọc đề, kiểm tra script, thiết kế 3 lớp, sinh mã C# WinForms và bản demo Python/SQLite, viết ca kiểm thử, tài liệu chạy và báo cáo.
+Kết quả kiểm thử thật nằm trong KetQuaKiemThu.txt, KetQuaAPI.json, UngVienPhuHop.csv.
+Không phải ảnh chụp hoặc liên kết chia sẻ cuộc trò chuyện. Nhóm cần tạo liên kết chia sẻ từ chính cuộc trò chuyện này hoặc chụp ảnh màn hình trao đổi thật và đính kèm báo cáo trước khi nộp.
